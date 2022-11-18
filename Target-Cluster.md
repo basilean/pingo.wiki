@@ -3,7 +3,7 @@ This is basic configuration you need at target cluster.
 ## Service Account
 Is the one that PinGo will use to authenticate against the Kubernetes API.
 
-Using name **pingo** and namespace **default**, change if needed.
+Using name **pingo** and namespace **default**, change them if needed, just remember to do so on the following steps.
 ```
 kind: ServiceAccount
 apiVersion: v1
@@ -11,7 +11,11 @@ metadata:
   name: pingo
   namespace: default
 ```
-Remember to save **token** generated for this account.
+## Token
+Remember to save **token** generated for this account. Using 10 years of duration.
+```bash
+kubectl -n default create token pingo --duration 87600h
+```
 
 ## ClusterRole
 This role allows to **list** and **get** objects **nodes**
