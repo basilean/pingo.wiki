@@ -7,9 +7,9 @@ metadata:
   name: pingo
   namespace: default
 data:
-  PINGO_API: aHR0cHM6Ly9IT1NUOlBPUlQK
-  PINGO_TOKEN: QV9WRVJZX0xPTkdfVE9LRU4K
-  PINGO_CA: QV9WRVJZX0xPTkdfU1RSSU5HX0FMUkVBRFlfQkFTRTY0Cg==
+  PINGO_API: aHR0cHM6Ly9IT1NUOlBPUlQ=
+  PINGO_TOKEN: QV9WRVJZX0xPTkdfVE9LRU4=
+  PINGO_CA: QV9WRVJZX0xPTkdfU1RSSU5HX0FMUkVBRFlfQkFTRTY0
 type: Opaque
 ```
 For API and TOKEN you can simple (use flag **-n** to avoid newline):
@@ -25,6 +25,8 @@ For CA, you need to run openssl command to get it from Kubernetes API endpoint, 
 ```bash
 echo "" | openssl s_client -connect HOST:PORT -prexit 2>/dev/null | sed -n -e '/BEGIN\ CERTIFICATE/,/END\ CERTIFICATE/ p' | base64 -w0 | base64 -w0
 ```
+
+:warning: Be careful at time of copy, do not include prompt or miss a char.
 ## Deployment
 ```
 kind: Deployment
