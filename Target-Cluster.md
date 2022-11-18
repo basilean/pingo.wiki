@@ -12,7 +12,8 @@ metadata:
   namespace: default
 ```
 ## Token
-This step is not needed in OpenShift where a token is created by default.
+:information_source: This step is not needed in OpenShift where a token is created by default.
+
 Save output of the command below, it is the **token** that PinGo uses. Using duration of 10 years.
 ```bash
 kubectl -n default create token pingo --duration 87600h
