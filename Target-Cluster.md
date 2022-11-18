@@ -1,3 +1,5 @@
+This is basic configuration you need at target cluster.
+
 ## Service Account
 Is the one that PinGo will use to authenticate against the Kubernetes API.
 
@@ -29,7 +31,7 @@ rules:
 ```
 
 ## Create a ClusterRoleBinding
-If changed **ServiceAccount** avobe, edit according below.
+If changed **ServiceAccount** above, edit according below.
 ```
 kind: ClusterRoleBinding
 apiVersion: rbac.authorization.k8s.io/v1
