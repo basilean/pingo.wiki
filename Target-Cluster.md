@@ -12,7 +12,7 @@ metadata:
   namespace: default
 ```
 ## Token
-Remember to save **token** generated for this account. Using 10 years of duration.
+Save output of the command below, it is the **token** that PinGo uses. Using duration of 10 years.
 ```bash
 kubectl -n default create token pingo --duration 87600h
 ```
