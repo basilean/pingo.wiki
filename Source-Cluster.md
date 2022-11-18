@@ -21,9 +21,9 @@ It will give you something ready to copy and paste like:
 aHR0cHM6Ly9IT1NUOlBPUlQK
 ```
 
-For CA, you need to run openssl command, tweak output with sed and base64 twice, after that you will get string ready to copy and paste.
+For CA, you need to run openssl command to get it from Kubernetes API endpoint, tweak output with sed and encode base64 twice, after that, output string will be ready to copy and paste. Use **KUBERNETES_API_HOST:PORT** format without "http://".
 ```bash
-echo "" | openssl s_client -connect KUBERNETES_API:PORT -prexit 2>/dev/null | sed -n -e '/BEGIN\ CERTIFICATE/,/END\ CERTIFICATE/ p' | base64 -w0 | base64 -w0
+echo "" | openssl s_client -connect KUBERNETES_API_HOST:PORT -prexit 2>/dev/null | sed -n -e '/BEGIN\ CERTIFICATE/,/END\ CERTIFICATE/ p' | base64 -w0 | base64 -w0
 ```
 ## Create a Deployment
 ```
