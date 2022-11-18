@@ -30,7 +30,7 @@ rules:
       - nodes
 ```
 
-## Create a ClusterRoleBinding
+## ClusterRoleBinding
 If changed **ServiceAccount** above, edit according below.
 ```
 kind: ClusterRoleBinding
